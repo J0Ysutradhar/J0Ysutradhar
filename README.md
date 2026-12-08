@@ -1,67 +1,84 @@
-<div align="center">
-  <!-- <img src="https://capsule-render.vercel.app/api?type=waving&color=0:ffb300,100:ff4500&height=240&section=header&text=Joy%20Sutradhar&fontSize=68&fontColor=ffffff&fontAlignY=38&fontStyle=bold&desc=Automation%20Engineer%7CSoftware%20Developer%7CCEO%20of%20MetaXsouL%7CPython%20Developer&descSize=20&descAlignY=58&descColor=ffffffaa&animation=fadeIn&stroke=ffffff&strokeWidth=2" width="100%"/> -->
-</div>
+# Hi, I'm Joy Sutradhar 👋
+
+**Automation Engineer | Software Developer | CEO of MetaXsouL**
+
+I'm a software engineer and automation specialist helping businesses save time, cut costs, and scale smarter with technology.
+
+📍 Dhaka, Bangladesh · 🕐 UTC+6 (Asia/Dhaka)  
+📦 82 repositories · 📈 1,530 total contributions since 2021
 
 <div align="center">
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/j0ysutradhar/) [![Dev.to](https://img.shields.io/badge/Dev.to-0A0A0A?style=flat-square&logo=devdotto&logoColor=white)](https://dev.to/joy_sutrdhar) [![Email](https://img.shields.io/badge/Email-D14836?style=flat-square&logo=gmail&logoColor=white)](mailto:joysutradharpc@gmail.com) [![Portfolio](https://img.shields.io/badge/Portfolio-FF5722?style=flat-square&logo=googlechrome&logoColor=white)](http://joysutradhar.pro.bd/) ![Profile Views](https://komarev.com/ghpvc/?username=J0Ysutradhar&color=f97316&style=flat-square)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/joy-sutradhar-0925262ba) [![Dev.to](https://img.shields.io/badge/Dev.to-0A0A0A?style=flat-square&logo=devdotto&logoColor=white)](https://dev.to/joy_sutradhar) [![Email](https://img.shields.io/badge/Email-D14836?style=flat-square&logo=gmail&logoColor=white)](mailto:sutradharjoy2006@gmail.com) [![Portfolio](https://img.shields.io/badge/Portfolio-FF5722?style=flat-square&logo=googlechrome&logoColor=white)](https://metaxsoul.store/) ![Profile Views](https://komarev.com/ghpvc/?username=J0Ysutradhar&color=f97316&style=flat-square)
 
-![Building something](https://img.shields.io/badge/%F0%9F%94%B5%20Building%20something-3b82f6?style=flat-square) [![Building · PagePilot](https://img.shields.io/badge/Building%20%E2%86%92%20PagePilot-6366f1?style=flat-square&logo=github&logoColor=white)](https://pagepilot.metaxsoul.store/) ![Dhaka . UTC 6+](https://img.shields.io/badge/Dhaka%20.%20UTC%206%2B-333?style=flat-square)
+[![Building · PagePilot](https://img.shields.io/badge/Building%20·%20PagePilot-6366f1?style=flat-square&logo=github&logoColor=white)](https://pagepilot.metaxsoul.store/) ![Dhaka · UTC 6+](https://img.shields.io/badge/Dhaka%20·%20UTC%206%2B-333?style=flat-square)
 
 </div>
 
 ### About
 
-I’m Joy Sutradhar, a software engineer and automation specialist passionate about helping businesses save time, cut costs, and scale smarter with technology.
+I'm Joy Sutradhar, a software engineer and automation specialist passionate about helping businesses save time, cut costs, and scale smarter with technology.
 
-⌖ **Location** &nbsp; Dhaka, Bangladesh <br/>
-⌗ **Experience** &nbsp; CEO of METASOUL Dhaka <br/>
-◎ **Education** &nbsp; Computer Science <br/>
-⟳ **Learning** &nbsp; Blockchain, Webtech, Native system
-
----
-
-### Stack
-
-**Languages**
-
-<img src="https://skillicons.dev/icons?i=python&theme=dark" alt="Languages"/>
-
-**Frontend**
-
-<img src="https://skillicons.dev/icons?i=tailwind&theme=dark" alt="Frontend"/>
-
-**Backend & Databases**
-
-<img src="https://skillicons.dev/icons?i=django,flask,postgres,redis&theme=dark" alt="Backend & Databases"/>
-
-**DevOps & Cloud**
-
-<img src="https://skillicons.dev/icons?i=docker,azure,git,linux,vscode,nginx,githubactions&theme=dark" alt="DevOps & Cloud"/>
-
-**AI / ML**
-
-<img src="https://skillicons.dev/icons?i=opencv,numpy&theme=dark" alt="AI / ML"/>
+- 📍 **Location:** Dhaka, Bangladesh
+- 💼 **Experience:** CEO of MetaXsouL
+- 🎓 **Education:** Computer Science
+- 🌱 **Currently learning:** Blockchain
 
 ---
 
-### Languages
+### 🚀 Featured Projects
 
-🇬🇧 **English** &nbsp; ![Native](https://img.shields.io/badge/-Native-brightgreen?style=flat-square) <br/>
-🌐 **Hindi** &nbsp; ![Advanced](https://img.shields.io/badge/-Advanced-success?style=flat-square) <br/>
-🌐 **Bangla** &nbsp; ![Native](https://img.shields.io/badge/-Native-brightgreen?style=flat-square) <br/>
+- **[SkyCursor](https://github.com/J0Ysutradhar/SkyCursor)** — A virtual mouse that lets you control your computer mouse with simple hand movements captured via a webcam. *Python*
+- **[PagePilot](https://pagepilot.metaxsoul.store/)** — Currently building PagePilot. *https://pagepilot.metaxsoul.store/*
+- **[CrossWallet](https://github.com/J0Ysutradhar/CrossWallet)** — A modern, cross-platform cryptocurrency wallet that manages multiple wallets — MetaMask, Phantom, and Trust Wallet — in one interface. *JavaScript*
 
 ---
 
-### GitHub Stats
+### 🛠️ Tech Stack
 
-<div align="center">
+**Languages:** Python, JavaScript, HTML, CSS
 
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=J0Ysutradhar&show_icons=true&theme=merko&include_all_commits=true&count_private=true&hide_border=true"/> <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=J0Ysutradhar&layout=compact&langs_count=8&theme=merko&hide_border=true"/>
+<img src="https://skillicons.dev/icons?i=python,js,html,css&theme=dark" alt="Python, JavaScript, HTML, CSS" />
 
-[![GitHub Streak](https://streak-stats.demolab.com?user=J0Ysutradhar&theme=merko&hide_border=true)](https://git.io/streak-stats)
+**Frontend:** Tailwind CSS
 
-</div>
+<img src="https://skillicons.dev/icons?i=tailwind&theme=dark" alt="Tailwind CSS" />
 
+**Backend & Databases:** Django, Flask, PostgreSQL, Redis
 
-</div>
+<img src="https://skillicons.dev/icons?i=django,flask,postgres,redis&theme=dark" alt="Django, Flask, PostgreSQL, Redis" />
+
+**DevOps & Cloud:** Docker, Azure, Git, Linux, VS Code, Nginx, GitHub Actions
+
+<img src="https://skillicons.dev/icons?i=docker,azure,git,linux,vscode,nginx,githubactions&theme=dark" alt="Docker, Azure, Git, Linux, VS Code, Nginx, GitHub Actions" />
+
+**AI / ML:** OpenCV, NumPy
+
+<img src="https://skillicons.dev/icons?i=opencv,numpy&theme=dark" alt="OpenCV, NumPy" />
+
+---
+
+### Spoken Languages
+
+- 🇬🇧 **English** — Fluent / Professional
+- 🌐 **Hindi** — Advanced
+- 🌐 **Bangla** — Native
+
+---
+
+### 📊 GitHub Stats
+
+[![GitHub Streak](https://github-readme-streak-stats.herokuapp.com/?user=J0Ysutradhar&theme=dark&hide_border=true)](https://git.io/streak-stats)
+
+---
+
+### 📫 Contact / Connect
+
+- 📧 **Email:** sutradharjoy2006@gmail.com
+- 💼 **LinkedIn:** https://www.linkedin.com/in/joy-sutradhar-0925262ba
+- 🌐 **Portfolio:** https://metaxsoul.store/
+- ✍️ **Dev.to:** https://dev.to/joy_sutradhar
+
+---
+
+Thanks for visiting my profile! Feel free to reach out if you'd like to collaborate or talk about automation, software, or AI.
