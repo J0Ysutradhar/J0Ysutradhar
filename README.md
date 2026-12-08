@@ -54,7 +54,7 @@ I'm Joy Sutradhar, a software engineer and automation specialist passionate abou
 
 **AI / ML:** OpenCV, NumPy
 
-<img src="https://skillicons.dev/icons?i=opencv,numpy&theme=dark" alt="OpenCV, NumPy" />
+<img src="https://skillicons.dev/icons?i=opencv&theme=dark" alt="OpenCV, NumPy" />
 
 ---
 
