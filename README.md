@@ -6,7 +6,6 @@ I'm a Python/Django backend engineer and automation builder in Dhaka, Bangladesh
 
 📍 Dhaka, Bangladesh · 🕐 UTC+6 (Asia/Dhaka)  
 🌐 https://joysutradhar.pro.bd  
-Free Bangladesh tools I built: https://joysutradhar.pro.bd/tools/ (Fiverr fee calculator, F-commerce profit calculator, electricity bill calculator)
 📦 82 repositories · 📈 1,530 total contributions since 2021
 
 <div align="center">
